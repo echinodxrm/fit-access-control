@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # 🏋️‍♂️ GYM SKUD & Management System
 
 A professional management system for sports clubs and gyms featuring hardware integration for RFID access control, real-time financial analytics, and a modern desktop interface.
