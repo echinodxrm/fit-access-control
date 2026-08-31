@@ -1,0 +1,12 @@
+# База данных и секреты
+gym_base.db
+*.db
+*.sqlite3
+.env
+
+# Кэш Python и виртуальное окружение
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
